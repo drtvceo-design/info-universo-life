@@ -1,0 +1,61 @@
+# =====================================================================
+# BLINDAJE GIT · NODO PADRE DE RED (info-universo · drtvceo-design)
+# =====================================================================
+
+# 1. Credenciales, configuraciones privadas y secretos (PROHIBIDO SUBIR)
+.env
+.env.*
+*.env
+*key.env
+credentials.json
+client_secret*.json
+token.json
+*token*
+*.pem
+*.key
+wp-config.php
+wp-config-sample.php
+.private/
+**/.private/
+**/.litespeed_conf.php
+
+# 2. Volcados crudos de Hostinger en raíz (solo se versiona código limpio en /nodos/)
+/info.universolife.com/
+/universolife.com/
+/index.universolife.com/
+/api.universolife.com/
+/casa-red.universolife.com/
+/clinica.universolife.com/
+/backups_hostinger/
+
+# 3. Núcleo WordPress, cachés y plugins de terceros en caso de copia accidental
+**/wp-admin/
+**/wp-includes/
+**/wp-content/uploads/
+**/wp-content/languages/
+**/wp-content/litespeed/
+**/wp-content/jetpack-waf/
+**/wp-content/upgrade/
+**/wp-content/upgrade-temp-backup/
+**/wp-content/object-cache.php
+
+# 4. Sistema macOS, Python, Node y binarios pesados
+Icon?
+Icon*
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+*.db
+*.sqlite
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.mov

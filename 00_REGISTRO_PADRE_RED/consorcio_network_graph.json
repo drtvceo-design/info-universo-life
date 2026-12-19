@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.5.0",
+  "updated_at": "2026-12-19",
+  "network_role": "NODO_PADRE_DE_RED_CONSORCIO",
+  "github_owner": "drtvceo-design",
+  "repository_slug": "drtvceo-design/info-universo",
+  "governance_parent_repo": "https://github.com/drtvceo-design/eleusis-icono-SA",
+  "headquarters": "Sucre, Estado Plurinacional de Bolivia (UTC-04:00)",
+  "firewall_policy": {
+    "mode": "ACTIVE_ZERO_MIX",
+    "secrets_in_repo": 0,
+    "litigation_identifiers_allowed": false,
+    "excluded_external_domains": [
+      "apple-technology.com"
+    ],
+    "musa_creative_isolation": "Motor B (@flow-kuchiuyas-studio / Kuchi TV) opera bajo gobernanza creativa separada sin cruce clinico con Motor A."
+  },
+  "corporate_architecture": {
+    "strategic_matrix": {
+      "name": "Inversiones y Servicios Eleusis Ícono S.A.",
+      "founder_and_scientific_director": "Dr. Ignacio Pastor Tapia Vargas (Cirujano Plástico, Mat. Prof. T-677)",
+      "official_portals": [
+        "https://eleusis-icono.com/",
+        "https://info.universolife.com/",
+        "https://universolife.com/"
+      ]
+    },
+    "joint_ventures_seprec_libro_15": [
+      {
+        "id": "AA-01",
+        "name": "Asociación Accidental Eleusis Ícono",
+        "public_deed": "E.P. N° 116/2026 (Notaría N° 11 Sucre)",
+        "seprec_certificate": "Cert. SEPREC N° 1167778/2026",
+        "qr_verification": "901A4BUK1U",
+        "focus": "Infraestructura corporativa, ingeniería inmobiliaria, licitaciones D.S. N° 0181 y servicios integrales"
+      },
+      {
+        "id": "AA-02",
+        "name": "Asociación Accidental Panacea Ícono",
+        "public_deed": "E.P. N° 117/2026 (Notaría N° 11 Sucre)",
+        "seprec_certificate": "Cert. SEPREC N° 1167791/2026",
+        "qr_verification": "7UX1K2IF0A",
+        "focus": "Investigación biotecnológica, Química Verde, ciencia de datos, IA y verificación multi-cadena"
+      }
+    ],
+    "associated_operating_companies": [
+      {
+        "code": "SRL-01",
+        "legal_name": "Casared S.R.L.",
+        "nit_seprec": "474366027",
+        "public_deed": "E.P. N° 100/2026",
+        "qr_verification": "RGYC7EFWG7",
+        "vertical": "Ingeniería patrimonial inmobiliaria, obras civiles (CAB N° 6769), avalúos y estructuración RWA Sucre Cash Flow (Ley N° 1543, D.S. N° 5384, R.A. UIF/19/2025)",
+        "primary_portal": "https://casa-red.universolife.com/"
+      },
+      {
+        "code": "SRL-02",
+        "legal_name": "El Centenial S.R.L.",
+        "nit_seprec": "471860025",
+        "public_deed": "E.P. N° 99/2026",
+        "qr_verification": "KTAA2YCNIA",
+        "vertical": "Biotecnología fitoquímica ALKA-VASER-2026 (CitraCent, Aceta-C, EndoCent en Hacienda El Romeral), Grafeno Boliviano, Data Science e IA",
+        "primary_portal": "https://panacea-icono.org/"
+      },
+      {
+        "code": "SRL-03",
+        "legal_name": "Bomgo Club S.R.L.",
+        "nit_seprec": "473564020",
+        "public_deed": "E.P. N° 98/2026",
+        "qr_verification": "VMNQ1r6dDz73",
+        "vertical": "Hotelería médica postquirúrgica, nutrición especializada, gastronomía y logística corporativa",
+        "primary_portal": "https://boliviachic.com/"
+      },
+      {
+        "code": "SRL-04",
+        "legal_name": "Salar Opulenceliqours S.R.L.",
+        "nit_seprec": "514480025",
+        "public_deed": "E.P. N° 97/2026",
+        "qr_verification": "EKBB22LGVK",
+        "vertical": "Destilería industrial, comercio exterior e importación de insumos bioestéticos",
+        "primary_portal": "https://karapanza.in/"
+      }
+    ],
+    "autonomous_healthcare_entity": {
+      "legal_name": "Vaser Lipo Center S.R.L.",
+      "nit_seprec": "183728027",
+      "health_resolution": "R.A. SEDES-CH N° 2/2025",
+      "separation_rule": "Entidad sanitaria autónoma e independiente en Calle Colón N° 526, ajena jurídica, contable y patrimonialmente a las Asociaciones Accidentales del Consorcio (Art. 195 C.Com.)."
+    }
+  },
+  "multi_ava_hierarchy": {
+    "level_0_root": {
+      "id": "AVA-00-SUPREMA",
+      "hub_url": "https://info.universolife.com/",
+      "voice_profile": "Vindemiatrix (es-419, -16 LUFS)"
+    },
+    "verticals": [
+      {
+        "id": "AVA-01-CIENCIA",
+        "motor": "Motor A · Autoridad Médica & Medicina Computacional (Copiloto Humano 90/10)",
+        "domains": [
+          "https://drtapiavargas.com/",
+          "https://drtapiavargas.com/redes/",
+          "https://drtapiavargas.com/formulario/",
+          "https://itvmodels.com/",
+          "https://fibonacci.itvmodels.com/",
+          "https://token.drtapiavargas.com/"
+        ]
+      },
+      {
+        "id": "AVA-02-MEDIOS",
+        "motor": "Motor B · Motor MUSA v2.8.2 (@flow-kuchiuyas-studio, aislado bajo cortafuegos)",
+        "domains": [
+          "https://kuchiuyas.com/",
+          "https://porno.kuchiuyas.com/",
+          "https://civitai.kuchiuyas.com/"
+        ]
+      },
+      {
+        "id": "AVA-03-CULTURA",
+        "motor": "Motor C1 · Cultura, Moda, Hospitalidad & Biotecnología",
+        "domains": [
+          "https://boliviachic.com/",
+          "https://shop.boliviachic.com/",
+          "https://panacea-icono.org/"
+        ]
+      },
+      {
+        "id": "AVA-04-WEB3-INFRA",
+        "motor": "Motor C2 · Nodo Padre Universo Life, RWA Multi-Cadena & E-Commerce Multi-NIT",
+        "domains": [
+          "https://info.universolife.com/",
+          "https://universolife.com/",
+          "https://index.universolife.com/",
+          "https://api.universolife.com/",
+          "https://casa-red.universolife.com/",
+          "https://eleusis-icono.com/",
+          "https://eleusis.apple-war.com/",
+          "https://karapanza.in/",
+          "https://api.karapanza.in/"
+        ]
+      }
+    ]
+  },
+  "github_ecosystem_drtvceo_design": {
+    "organization_or_owner": "drtvceo-design",
+    "profile_url": "https://github.com/drtvceo-design",
+    "repositories": [
+      {
+        "name": "eleusis-icono-SA",
+        "role": "Gobernanza Multi-AVA v1.5.0, Colab v2.2, Censo Vivo y Conectores Locales",
+        "url": "https://github.com/drtvceo-design/eleusis-icono-SA"
+      },
+      {
+        "name": "info-universo",
+        "role": "Nodo Padre de Red Web & IA (Universo Life Hub Central, llms.txt, Grafo JSON de 20 portales y plugins maestros)"
+      },
+      {
+        "name": "REPOSITORIO-codigo",
+        "role": "Arquitectura Transversal Multi-Cadena y Microservicios",
+        "url": "https://github.com/drtvceo-design/REPOSITORIO-codigo"
+      }
+    ]
+  }
+}

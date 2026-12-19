@@ -1,0 +1,50 @@
+# Universo Life · Nodo Padre de Red del Consorcio Eleusis Ícono & Panacea Ícono
+
+> Portal central de información con Inteligencia Artificial (`AVA-00-SUPREMA`), arquitectura corporativa de 4 S.R.L. asociadas, biotecnología Química Verde (`ALKA-VASER-2026`), ciencia de materiales (`Grafeno Boliviano`), tokenización RWA (`Casared S.R.L.`), medicina computacional 3D (`Dr. Ignacio P. Tapia Vargas`) y medios transmedia (`Motor MUSA`).
+
+## Arquitectura Corporativa y Societaria (Sucre, Bolivia)
+
+- **Matriz Estratégica**: [Inversiones y Servicios Eleusis Ícono S.A.](https://eleusis-icono.com/) — Gobernanza multi-agente (`AVA-00` a `AVA-04`), propiedad intelectual e infraestructura tecnológica.
+- **Asociaciones Accidentales (Libro 15 SEPREC)**:
+  - **Asociación Accidental Eleusis Ícono** (`E.P. N° 116/2026`, `Cert. SEPREC N° 1167778/2026`, `QR: 901A4BUK1U`).
+  - **Asociación Accidental Panacea Ícono** (`E.P. N° 117/2026`, `Cert. SEPREC N° 1167791/2026`, `QR: 7UX1K2IF0A`).
+- **4 Sociedades Comerciales Asociadas (Régimen General SIAT-SIN)**:
+  - **Casared S.R.L.** (`NIT/SEPREC 474366027`, `QR: RGYC7EFWG7`): Ingeniería inmobiliaria, obras civiles y tokenización de flujos reales RWA (*Sucre Cash Flow*, Ley N° 1543 y D.S. N° 5384) en [casa-red.universolife.com](https://casa-red.universolife.com/).
+  - **El Centenial S.R.L.** (`NIT/SEPREC 471860025`, `QR: KTAA2YCNIA`): Biotecnología fitoquímica `ALKA-VASER-2026` (*CitraCent*, *Aceta-C*, *EndoCent* en Hacienda El Romeral), Grafeno Boliviano, Data Science e IA en [panacea-icono.org](https://panacea-icono.org/).
+  - **Bomgo Club S.R.L.** (`NIT/SEPREC 473564020`, `QR: VMNQ1r6dDz73`): Hotelería médica postquirúrgica, nutrición especializada y hospitalidad.
+  - **Salar Opulenceliqours S.R.L.** (`NIT/SEPREC 514480025`, `QR: EKBB22LGVK`): Destilería industrial, comercio exterior e insumos bioestéticos.
+- **5ª Entidad Sanitaria Autónoma**: **Vaser Lipo Center S.R.L.** (`NIT/SEPREC 183728027`, `R.A. SEDES-CH N° 2/2025`), unidad quirúrgica independiente jurídica, contable y patrimonialmente de las Asociaciones Accidentales.
+
+## Nodos del Ecosistema Universo Life (Padre de Red)
+
+- [Hub Central con IA AVA](https://info.universolife.com/): Nodo padre interactivo, directorio de verticales, ciencia de materiales y mapa oficial de los 20 portales del Consorcio.
+- [Plataforma Matriz Universo Life](https://universolife.com/): Educación tecnológica, IA aplicada y economía digital sostenible.
+- [Índice Maestro de Red](https://index.universolife.com/): Enrutador transversal de servicios y catálogos del ecosistema.
+- [API Universo Life](https://api.universolife.com/): Microservicios y manifiesto JSON del grafo de red (`consorcio_network_graph.json`).
+- [Casared RWA](https://casa-red.universolife.com/): Portal de estructuración patrimonial inmobiliaria y flujos auditables.
+
+## Verticales Conectadas del Consorcio (20 Portales Activos)
+
+- **Vertical 1 · Medicina Computacional & Cirugía Plástica (`AVA-01`)**:
+  - [Portal Oficial Dr. Ignacio P. Tapia Vargas (Mat. T-677)](https://drtapiavargas.com/)
+  - [Pre-Evaluación Médica Copiloto 90/10](https://drtapiavargas.com/formulario/)
+  - [Hub Oficial de Redes Médicas Verificadas](https://drtapiavargas.com/redes/)
+  - [Simulador Morfométrico 3D Fibonacci](https://fibonacci.itvmodels.com/) y [Catálogo ITV Models](https://itvmodels.com/)
+- **Vertical 2 · Biotecnología, Grafeno & Economía Circular (`AVA-03 / Panacea Ícono`)**:
+  - [Panacea Ícono · Ciencia, IA & Alka-Vaser](https://panacea-icono.org/)
+  - [Grafeno y Economía Circular desde Bolivia](https://info.universolife.com/grafeno-y-economia-circular-hacia-una-nueva-frontera-de-materiales-sostenibles-desde-bolivia/)
+  - [Investigación: Grafeno y Materiales Avanzados](https://info.universolife.com/investigacion/)
+- **Vertical 3 · Cultura, Moda & Comercio QR Multi-NIT (`AVA-03 / AVA-04`)**:
+  - [Karapanza E-Commerce Multi-NIT & RWA](https://karapanza.in/)
+  - [Bolivia Chic](https://boliviachic.com/) y [Shop Bolivia Chic](https://shop.boliviachic.com/)
+- **Vertical 4 · Medios Digitales & Estudio Creativo MUSA (`AVA-02`, aislado bajo cortafuegos)**:
+  - [Portal Cultural y Literario Los Kuchiuyas](https://kuchiuyas.com/)
+
+## Repositorios Oficiales GitHub (`drtvceo-design`)
+
+- [Gobernanza Multi-AVA Holding Eleusis Ícono S.A.](https://github.com/drtvceo-design/eleusis-icono-SA)
+- [Perfil Oficial GitHub drtvceo-design](https://github.com/drtvceo-design)
+
+## Optional
+
+- [Agent (MCP protocol)](websites-agents.hostinger.com/info.universolife.com/mcp)

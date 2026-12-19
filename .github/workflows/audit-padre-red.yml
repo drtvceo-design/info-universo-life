@@ -1,0 +1,41 @@
+name: Auditoria Nodo Padre de Red · Consorcio Eleusis & Panacea
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  audit-firewall-and-syntax:
+    name: Cortafuegos, Sintaxis PHP y Grafo JSON
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar PHP 8.2
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          coverage: none
+
+      - name: Auditar Cortafuegos y Cero Secretos
+        run: bash ./scripts/pre_commit_cortafuegos_y_secretos.sh
+
+      - name: Validar Grafo Maestro JSON del Consorcio
+        run: |
+          python3 - << 'PY'
+          import json
+          with open("00_REGISTRO_PADRE_RED/consorcio_network_graph.json", encoding="utf-8") as f:
+              g = json.load(f)
+          assert g["network_role"] == "NODO_PADRE_DE_RED_CONSORCIO"
+          assert len(g["corporate_architecture"]["associated_operating_companies"]) == 4
+          assert "apple-technology.com" in g["firewall_policy"]["excluded_external_domains"]
+          print("Grafo JSON verificado:", g["schema_version"])
+          PY
+
+      - name: Validar Sintaxis PHP en Nodos
+        run: |
+          find ./nodos -name "*.php" -print0 | xargs -0 -n1 php -l
