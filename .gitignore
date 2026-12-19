@@ -28,7 +28,15 @@ wp-config-sample.php
 /clinica.universolife.com/
 /backups_hostinger/
 
-# 3. Núcleo WordPress, cachés y plugins de terceros en caso de copia accidental
+# 3. Cabinas privadas personales/familiares y documentos pesados de api.universolife.com
+#    (permanecen en respaldo local y en Hostinger cifrados con AES-256-GCM, nunca en GitHub público)
+nodos/api.universolife.com/public/ava_vivo.php
+nodos/api.universolife.com/public/familia.php
+nodos/api.universolife.com/public/refugio.php
+nodos/api.universolife.com/public/index.php
+nodos/api.universolife.com/public/docs_publicos_seprec/
+
+# 4. Núcleo WordPress, cachés y plugins de terceros en caso de copia accidental
 **/wp-admin/
 **/wp-includes/
 **/wp-content/uploads/
@@ -39,7 +47,7 @@ wp-config-sample.php
 **/wp-content/upgrade-temp-backup/
 **/wp-content/object-cache.php
 
-# 4. Sistema macOS, Python, Node y binarios pesados
+# 5. Sistema macOS, Python, Node y binarios pesados
 Icon?
 Icon*
 .DS_Store
