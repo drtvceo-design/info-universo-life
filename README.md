@@ -1,7 +1,8 @@
-# `info-universo` · Nodo Padre de Red Web & IA (`Universo Life` · Consorcio Eleusis Ícono & Panacea Ícono)
+# `info-universo-life` · Nodo Padre de Red Web & IA (`Universo Life` · Consorcio Eleusis Ícono & Panacea Ícono)
 
 Repositorio central de enrutamiento web, manifiestos para Inteligencia Artificial (`llms.txt` + endpoint REST `/wp-json/universolife/v1/network`) y gobernanza del ecosistema **Universo Life** conectado con los **20 portales activos** de **Inversiones y Servicios Eleusis Ícono S.A.** en Sucre, Bolivia.
 
+- **Repositorio Oficial:** [https://github.com/drtvceo-design/info-universo-life.git](https://github.com/drtvceo-design/info-universo-life.git)
 - **Propietario GitHub:** [github.com/drtvceo-design](https://github.com/drtvceo-design)
 - **Repositorio Hermano de Gobernanza Multi-AVA (`v1.5.0`):** [eleusis-icono-SA](https://github.com/drtvceo-design/eleusis-icono-SA)
 - **Portal Hub Central Activo:** [https://info.universolife.com/](https://info.universolife.com/)
@@ -14,7 +15,7 @@ Repositorio central de enrutamiento web, manifiestos para Inteligencia Artificia
 ```mermaid
 graph TD
     GH["GitHub: drtvceo-design"] --> GOV["eleusis-icono-SA (Gobernanza Multi-AVA v1.5.0 + Colab v2.2)"]
-    GH --> PADRE["info-universo (NODO PADRE DE RED WEB & IA)"]
+    GH --> PADRE["info-universo-life (NODO PADRE DE RED WEB & IA)"]
     GH --> COD["REPOSITORIO-codigo (Microservicios & Multi-Cadena)"]
 
     PADRE --> REG["00_REGISTRO_PADRE_RED (consorcio_network_graph.json + llms.txt)"]

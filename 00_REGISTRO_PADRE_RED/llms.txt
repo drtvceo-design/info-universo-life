@@ -42,6 +42,7 @@
 
 ## Repositorios Oficiales GitHub (`drtvceo-design`)
 
+- [Nodo Padre de Red Web & IA (`info-universo-life`)](https://github.com/drtvceo-design/info-universo-life.git)
 - [Gobernanza Multi-AVA Holding Eleusis Ícono S.A.](https://github.com/drtvceo-design/eleusis-icono-SA)
 - [Perfil Oficial GitHub drtvceo-design](https://github.com/drtvceo-design)
 

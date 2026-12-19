@@ -10,7 +10,7 @@
 | Nivel | Repositorio | Función dentro del Ecosistema | Portal Principal |
 | :---: | :--- | :--- | :--- |
 | **0 · Gobernanza** | [**`eleusis-icono-SA`**](https://github.com/drtvceo-design/eleusis-icono-SA) | Orquestación Multi-AVA (`1 + 4 + 8` nodos, `16` agentes, `32` aristas), Cuaderno Colab `v2.2`, Censo Vivo y Cortafuegos `ACTIVE_ZERO_MIX`. | [eleusis-icono.com](https://eleusis-icono.com/) |
-| **1 · Nodo Padre Web & IA** | **`info-universo`** | Hub Central de Información con IA (`AVA`), Grafo Maestro JSON de los `20` portales, `llms.txt` y gobernanza de subdominios `universolife.com`. | [info.universolife.com](https://info.universolife.com/) |
+| **1 · Nodo Padre Web & IA** | [**`info-universo-life`**](https://github.com/drtvceo-design/info-universo-life.git) | Hub Central de Información con IA (`AVA`), Grafo Maestro JSON de los `20` portales, `llms.txt` y gobernanza de subdominios `universolife.com`. | [info.universolife.com](https://info.universolife.com/) |
 | **2 · Infraestructura & Web3** | [**`REPOSITORIO-codigo`**](https://github.com/drtvceo-design/REPOSITORIO-codigo) | Microservicios transversales, verificación multi-cadena (**Algorand**, **Solana**, **BNB Smart Chain**, **Flow EVM**) y activos RWA. | [karapanza.in](https://karapanza.in/) |
 
 ---

@@ -3,7 +3,8 @@
   "updated_at": "2026-12-19",
   "network_role": "NODO_PADRE_DE_RED_CONSORCIO",
   "github_owner": "drtvceo-design",
-  "repository_slug": "drtvceo-design/info-universo",
+  "repository_slug": "drtvceo-design/info-universo-life",
+  "repository_url": "https://github.com/drtvceo-design/info-universo-life.git",
   "governance_parent_repo": "https://github.com/drtvceo-design/eleusis-icono-SA",
   "headquarters": "Sucre, Estado Plurinacional de Bolivia (UTC-04:00)",
   "firewall_policy": {
@@ -152,8 +153,9 @@
         "url": "https://github.com/drtvceo-design/eleusis-icono-SA"
       },
       {
-        "name": "info-universo",
-        "role": "Nodo Padre de Red Web & IA (Universo Life Hub Central, llms.txt, Grafo JSON de 20 portales y plugins maestros)"
+        "name": "info-universo-life",
+        "role": "Nodo Padre de Red Web & IA (Universo Life Hub Central, llms.txt, Grafo JSON de 20 portales y plugins maestros)",
+        "url": "https://github.com/drtvceo-design/info-universo-life"
       },
       {
         "name": "REPOSITORIO-codigo",
